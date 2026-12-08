@@ -1,0 +1,6 @@
+{
+  "name": "My App",
+  "description": "Describe what this site is for in one sentence.",
+  "url": "http://localhost:3000",
+  "mode": "public"
+}

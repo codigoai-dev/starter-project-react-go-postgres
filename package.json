@@ -1,0 +1,35 @@
+{
+  "name": "react-go-postgres",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "postinstall": "node scripts/registry.mjs",
+    "dev": "node scripts/dev.mjs",
+    "prebuild": "node scripts/registry.mjs && node scripts/check.mjs",
+    "build": "tsc && vite build && vite build --ssr app/frontend/prerender.tsx --outDir dist/prerender && node dist/prerender/prerender.js && go build -o bin/ ./app/backend",
+    "start": "go run ./app/backend",
+    "test": "node --test \"core/**/*.test.ts\" \"features/**/*.test.ts\" && go test ./app/... ./core/... ./features/...",
+    "check": "node scripts/registry.mjs && node scripts/check.mjs",
+    "new": "node scripts/new.mjs",
+    "remove": "node scripts/remove.mjs",
+    "replace": "node scripts/replace.mjs",
+    "switch": "node scripts/switch.mjs",
+    "migrate": "node scripts/registry.mjs && go run ./app/backend --migrate",
+    "pretest": "node scripts/registry.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~6.0.0",
+    "vite": "^8.1.0"
+  }
+}
