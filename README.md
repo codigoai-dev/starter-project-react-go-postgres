@@ -1,10 +1,10 @@
 # Free Go + React + PostgreSQL Starter Template (net/http)
 
-A free Go + React + PostgreSQL starter template and boilerplate for building websites or web apps with an AI coding agent. It gives you a shared map of app wiring, core capabilities and optional features. A skeleton, not a finished product: no theme, content or optional features are included.
+A free Go + React + PostgreSQL starter template and boilerplate for building websites or web apps with an AI coding agent. The starter project separates app wiring, core capabilities and optional features. A skeleton, not a finished product: no theme, content or optional features are included.
 
 [Free Go + React + PostgreSQL starter template: details and setup](https://codigoai.dev/library/stacks/react-go-postgres).
 
-Related: [React + FastAPI](https://github.com/codigoai-dev/starter-project-react-fastapi-postgres) · [React + Spring Boot](https://github.com/codigoai-dev/starter-project-react-springboot-postgres) · [PERN](https://github.com/codigoai-dev/starter-project-pern) · [All starter projects](https://codigoai.dev/library/stacks).
+Related: [React + FastAPI](https://github.com/codigoai-dev/starter-project-react-fastapi-postgres) · [React + Spring Boot](https://github.com/codigoai-dev/starter-project-react-springboot-postgres) · [PERN](https://github.com/codigoai-dev/starter-project-pern) · [All starter templates](https://codigoai.dev/library/stacks).
 
 It keeps code in the right place. It doesn't check that the code works or is secure, so review what gets built.
 
